@@ -5,12 +5,12 @@
   "fonts": [
     {
       "name": "Edo SZ",
-      "url": "https://github.com/WlloX/larafonts/raw/refs/heads/main/fonts/edosz.ttf",
+      "url": "https://github.com/WlloX/larafonts/raw/refs/heads/main/fonts/edosz_patched.ttf",
       "format": "truetype"
     },
     {
       "name": "The Tojo Captioner",
-      "url": "https://github.com/WlloX/larafonts/raw/refs/heads/main/fonts/TheTojoCaptioner-Regular.ttf",
+      "url": "https://github.com/WlloX/larafonts/raw/refs/heads/main/fonts/TheTojoCaptioner-Regular_patched.ttf",
       "format": "truetype"    
     }
   ]
